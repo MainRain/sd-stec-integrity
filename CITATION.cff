@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Regional SD-STEC Integrity Monitoring: State-Dependent LP Gaussian Overbounding & SDIonModel Binary"
+message: "If you use this software, lookup table, or dataset in your research, please cite the accompanying manuscript."
+type: software
+authors:
+  - family-names: Yang
+    given-names: Yuhang
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+    email: "yangyuhang@whu.edu.cn"
+  - family-names: Ren
+    given-names: Xiaodong
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+  - family-names: Wu
+    given-names: Jianfeng
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+  - family-names: Le
+    given-names: Xuan
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+  - family-names: Jian
+    given-names: Linghuo
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+  - family-names: Zhang
+    given-names: Xiaohong
+    affiliation: "School of Geodesy and Geomatics, Wuhan University"
+    email: "xhzhang@sgg.whu.edu.cn"
+license: MIT
+keywords:
+  - GNSS
+  - PPP-RTK
+  - SD-STEC
+  - Integrity monitoring
+  - Gaussian overbounding
+  - Universal kriging

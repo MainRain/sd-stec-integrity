@@ -1,0 +1,46 @@
+# SDIonModel 2.4.9 Configuration Template (Regional SD-STEC Integrity Monitoring)
+# Replace <INPUT_IPP_DIR> and <OUTPUT_PREFIX> with your local paths before running:
+#   SDIonModel.exe SIM_template.opt
+
+# File I/O -----------------------------------------------------------------
+input          = 1 ./sample_ipp_dir            # 1: directory containing *.ipp files; 2: ipplist.txt
+stecfileformat = 1                             # 1: SGG IPP format
+output         = ./output/SIM_Kriging_stec.poly
+
+# Model options ------------------------------------------------------------
+satsys         = all                           # all = GPS + GAL + BDS2 + BDS3 + GLO
+satdiff        = true                          # true: between-satellite SD-STEC
+modeltype      = 11                            # 11: universal kriging
+segment        = 0                             # 0: epoch-wise
+resigridres    = 2                             # grid resolution (deg)
+b_chooseValid  = true
+b_outPureStec  = false
+
+# Kriging semi-variogram parameters ----------------------------------------
+ResiModelKriging   = false
+Kriging_bGrid_para = true
+Kriging_para       = 0.46 0.27 2000            # fallback sill, nugget, range (km)
+Kriging_para_file  = ./y2025_all_models_simple.txt
+kriging_sd_sv_type = 3
+
+# Three-tier online SD-STEC integrity monitoring ---------------------------
+bIon_Integrity                 = true
+R_IPPSearch                    = 300 2000 100
+ThreatModel                    = false
+SD_layered_integrity           = true
+SD_local_set_mode              = 1
+SD_local_radius_km             = 1300
+SD_offline_calibration         = true
+SD_simple_loo                  = true
+SD_background_loo              = true
+SD_online_observation_loo      = true
+SD_raw_consistency             = false
+SD_calibration_compact_output  = true
+SD_calibration_loo_diagnostics = true
+SD_validation_fixed_epochs     = 5
+SD_require_qualified_truth     = false
+SD_require_qualified_support   = false
+SD_quality_min_lock            = 30
+SD_quality_max_phase_z         = 4
+SD_prediction_max_weight_norm  = 10
+SD_prediction_max_trend_condition = 1000000
